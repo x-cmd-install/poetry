@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,308 · **Forks**: 2,762 · **Open issues**: 6,400 · **Contributors**: 683
+- **Stars**: 34,315 · **Forks**: 2,787 · **Open issues**: 6,400 · **Contributors**: 682
 
 ## Totals (cumulative)
 
-- **Releases**: 156 · **Merged PRs**: 2637 · **Open PRs**: 159 · **Closed issues**: 5902 · **Open issues**: 498 · **Commits**: 3928
+- **Releases**: 156 · **Merged PRs**: 2637 · **Open PRs**: 160 · **Closed issues**: 5902 · **Open issues**: 498 · **Commits**: 3928
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 19 | 59 | 3 | 23 | 32 |
-| last60d | 2026-09-29 | 1 | 37 | 86 | 8 | 25 | 43 |
-| 90d | 2026-08-30 | 4 | 70 | 111 | 13 | 29 | 84 |
-| last180d | 2026-06-01 | 5 | 105 | 133 | 22 | 36 | 120 |
-| 360d | 2025-12-03 | 12 | 256 | 141 | 70 | 46 | 264 |
-| last720d | 2024-12-08 | 21 | 467 | 151 | 370 | 110 | 514 |
+| 30d | 2026-10-30 | 1 | 19 | 60 | 3 | 23 | 32 |
+| last60d | 2026-09-30 | 1 | 37 | 85 | 8 | 25 | 43 |
+| 90d | 2026-08-31 | 4 | 69 | 112 | 12 | 29 | 84 |
+| last180d | 2026-06-02 | 5 | 105 | 134 | 22 | 36 | 120 |
+| 360d | 2025-12-04 | 12 | 256 | 142 | 70 | 46 | 264 |
+| last720d | 2024-12-09 | 21 | 467 | 152 | 370 | 110 | 514 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for poetry lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:51:14Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:23:31Z._
