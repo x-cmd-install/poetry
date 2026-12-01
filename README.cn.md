@@ -32,7 +32,7 @@ x install poetry
 
 - **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Binary-Artifacts** (0/10) — binaries present in source code
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
 
@@ -48,22 +48,22 @@ x install poetry
 
 ## 流行度
 
-- **Star**: 34,316 · **Fork**: 2,786 · **开放 issue**: 6,403 · **贡献者**: 682
+- **Star**: 34,315 · **Fork**: 2,787 · **开放 issue**: 6,403 · **贡献者**: 682
 
 ## 累计统计
 
-- **发布数**: 156 · **已合并 PR**: 2637 · **开放 PR**: 164 · **已关闭 issue**: 5902 · **开放 issue**: 501 · **提交数**: 3928
+- **发布数**: 156 · **已合并 PR**: 2637 · **开放 PR**: 162 · **已关闭 issue**: 5902 · **开放 issue**: 501 · **提交数**: 3928
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 18 | 63 | 3 | 26 | 28 |
-| last60d | 2026-10-01 | 1 | 37 | 87 | 8 | 28 | 41 |
-| 90d | 2026-09-01 | 4 | 69 | 116 | 12 | 32 | 74 |
-| last180d | 2026-06-03 | 5 | 105 | 138 | 22 | 39 | 116 |
-| 360d | 2025-12-05 | 12 | 256 | 146 | 70 | 49 | 260 |
-| last720d | 2024-12-10 | 21 | 467 | 156 | 370 | 113 | 513 |
+| 30d | 2026-11-01 | 1 | 18 | 56 | 3 | 26 | 28 |
+| last60d | 2026-10-02 | 1 | 36 | 82 | 8 | 28 | 41 |
+| 90d | 2026-09-02 | 4 | 69 | 114 | 12 | 32 | 74 |
+| last180d | 2026-06-04 | 5 | 105 | 135 | 22 | 39 | 116 |
+| 360d | 2025-12-06 | 12 | 255 | 144 | 69 | 49 | 260 |
+| last720d | 2024-12-11 | 21 | 467 | 154 | 370 | 113 | 511 |
 
 ## Release 资产
 
@@ -81,4 +81,4 @@ poetry 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:37:02Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T16:21:38Z._

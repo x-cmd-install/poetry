@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Binary-Artifacts** (0/10) — binaries present in source code
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,316 · **Forks**: 2,786 · **Open issues**: 6,403 · **Contributors**: 682
+- **Stars**: 34,315 · **Forks**: 2,787 · **Open issues**: 6,403 · **Contributors**: 682
 
 ## Totals (cumulative)
 
-- **Releases**: 156 · **Merged PRs**: 2637 · **Open PRs**: 164 · **Closed issues**: 5902 · **Open issues**: 501 · **Commits**: 3928
+- **Releases**: 156 · **Merged PRs**: 2637 · **Open PRs**: 162 · **Closed issues**: 5902 · **Open issues**: 501 · **Commits**: 3928
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 18 | 63 | 3 | 26 | 28 |
-| last60d | 2026-10-01 | 1 | 37 | 87 | 8 | 28 | 41 |
-| 90d | 2026-09-01 | 4 | 69 | 116 | 12 | 32 | 74 |
-| last180d | 2026-06-03 | 5 | 105 | 138 | 22 | 39 | 116 |
-| 360d | 2025-12-05 | 12 | 256 | 146 | 70 | 49 | 260 |
-| last720d | 2024-12-10 | 21 | 467 | 156 | 370 | 113 | 513 |
+| 30d | 2026-11-01 | 1 | 18 | 56 | 3 | 26 | 28 |
+| last60d | 2026-10-02 | 1 | 36 | 82 | 8 | 28 | 41 |
+| 90d | 2026-09-02 | 4 | 69 | 114 | 12 | 32 | 74 |
+| last180d | 2026-06-04 | 5 | 105 | 135 | 22 | 39 | 116 |
+| 360d | 2025-12-06 | 12 | 255 | 144 | 69 | 49 | 260 |
+| last720d | 2024-12-11 | 21 | 467 | 154 | 370 | 113 | 511 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for poetry lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:37:01Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:21:37Z._
