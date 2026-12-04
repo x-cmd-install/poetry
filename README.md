@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,318 · **Forks**: 2,793 · **Open issues**: 6,403 · **Contributors**: 682
+- **Stars**: 34,317 · **Forks**: 2,791 · **Open issues**: 6,403 · **Contributors**: 682
 
 ## Totals (cumulative)
 
-- **Releases**: 156 · **Merged PRs**: 2637 · **Open PRs**: 161 · **Closed issues**: 5903 · **Open issues**: 500 · **Commits**: 3928
+- **Releases**: 156 · **Merged PRs**: 2637 · **Open PRs**: 164 · **Closed issues**: 5904 · **Open issues**: 499 · **Commits**: 3928
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 18 | 53 | 3 | 24 | 28 |
-| last60d | 2026-10-03 | 1 | 36 | 80 | 8 | 28 | 41 |
-| 90d | 2026-09-03 | 4 | 69 | 113 | 12 | 32 | 74 |
-| last180d | 2026-06-05 | 5 | 105 | 134 | 22 | 39 | 116 |
-| 360d | 2025-12-07 | 12 | 253 | 143 | 68 | 49 | 260 |
-| last720d | 2024-12-12 | 21 | 466 | 153 | 370 | 112 | 511 |
+| 30d | 2026-11-04 | 1 | 17 | 50 | 4 | 22 | 28 |
+| last60d | 2026-10-05 | 1 | 36 | 83 | 9 | 27 | 41 |
+| 90d | 2026-09-05 | 4 | 64 | 116 | 13 | 31 | 74 |
+| last180d | 2026-06-07 | 5 | 101 | 135 | 23 | 38 | 116 |
+| 360d | 2025-12-09 | 12 | 251 | 146 | 67 | 48 | 260 |
+| last720d | 2024-12-14 | 21 | 466 | 156 | 370 | 111 | 511 |
 
 ## Release assets
 
@@ -71,6 +71,24 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [poetry-2.5.2-py3-none-any.whl](https://github.com/python-poetry/poetry/releases/download/2.5.2/poetry-2.5.2-py3-none-any.whl) | 300.6 KiB | `other` |
 | [poetry-2.5.2.tar.gz](https://github.com/python-poetry/poetry/releases/download/2.5.2/poetry-2.5.2.tar.gz) | 3.2 MiB | `native/unknown` |
+
+## Distribution status
+
+Reported by **138** distros on [repology.org](https://repology.org/project/poetry). **20** are ✅ on the latest upstream release, **79** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.3.4` | ⚠️ outdated |
+| Debian 14 | `2.3.4` | ⚠️ outdated |
+| Debian 13 | `2.1.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.3.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.8.2` | ⚠️ outdated |
+| Arch | `2.5.1` | ⚠️ outdated |
+| Homebrew | `2.5.2` | ✅ latest |
+| Fedora rawhide | `2.4.3` | ⚠️ outdated |
+| Nix unstable | `2.5.2` | ✅ latest |
+| Alpine edge | `2.5.2` | ✅ latest |
+| openSUSE Tumbleweed | `2.4.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -81,4 +99,4 @@ Install metadata for poetry lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:37:38Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:13:23Z._
