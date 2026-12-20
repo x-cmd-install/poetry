@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 307869,
       "digest": "sha256:63ef7b008e6a2372c5c1747bf3d5247df2320005dbefaa3c3fc82669e63ba497",
-      "download_count": 52,
+      "download_count": 53,
       "created_at": "2026-12-08T16:25:48Z",
       "updated_at": "2026-12-08T16:25:49Z",
       "browser_download_url": "https://github.com/python-poetry/poetry/releases/download/2.5.3/poetry-2.5.3-py3-none-any.whl"
