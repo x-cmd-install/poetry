@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 307869,
       "digest": "sha256:63ef7b008e6a2372c5c1747bf3d5247df2320005dbefaa3c3fc82669e63ba497",
-      "download_count": 53,
+      "download_count": 55,
       "created_at": "2026-12-08T16:25:48Z",
       "updated_at": "2026-12-08T16:25:49Z",
       "browser_download_url": "https://github.com/python-poetry/poetry/releases/download/2.5.3/poetry-2.5.3-py3-none-any.whl"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3326029,
       "digest": "sha256:8c8d5c7031bc1953d04b310152e72ad3ee2dae17bcc979a16dae4aecf38f2ee9",
-      "download_count": 28,
+      "download_count": 31,
       "created_at": "2026-12-08T16:25:48Z",
       "updated_at": "2026-12-08T16:25:49Z",
       "browser_download_url": "https://github.com/python-poetry/poetry/releases/download/2.5.3/poetry-2.5.3.tar.gz"
@@ -114,8 +114,8 @@
   "body": "### Fixed\r\n\r\n- Fix an issue where `poetry lock` wrote overlapping markers for two locked versions of the same package so that both versions were installed into the same environment ([#11301](https://github.com/python-poetry/poetry/pull/11301)).\r\n- Fix an issue where `poetry lock` took very long or failed when an extra required a stricter version of a dependency than another requirement ([#11301](https://github.com/python-poetry/poetry/pull/11301)).",
   "reactions": {
     "url": "https://api.github.com/repos/python-poetry/poetry/releases/474010452/reactions",
-    "total_count": 1,
-    "+1": 1,
+    "total_count": 2,
+    "+1": 2,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,

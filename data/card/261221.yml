@@ -1,0 +1,141 @@
+about:
+  description: "Python packaging and dependency management made easy"
+  license: MIT
+  homepage: https://python-poetry.org
+  head: 3e3f182
+  archived: false
+  latestVersion: "2.5.3"
+  latestRelease: "2.5.3"
+  latestPrerelease: "1.2.0rc2"
+  collectedAt: 2026-12-21T05:29:41Z
+timeline:
+  created: 2018-02-28
+  lastCommit: 2026-12-08
+  lastVersion: 2026-12-08
+  lastRelease: 2026-12-08
+  lastPrerelease: 2022-08-26
+popularity:
+  star: 34324
+  watcher: 207
+  fork: 2792
+  release: 157
+  contributor: 682
+  pullRequest: 3779
+  issue: 6419
+language:
+  Python: 2462686
+  HTML: 261774
+totalBytes: 2724460
+recent:
+  last30d:
+    since: 2026-11-21
+    release: 2
+    mergedPR: 4
+    openPR: 73
+    closedIssue: 6
+    openIssue: 24
+    commit: 2
+  last60d:
+    since: 2026-10-22
+    release: 2
+    mergedPR: 28
+    openPR: 113
+    closedIssue: 11
+    openIssue: 36
+    commit: 36
+  last90d:
+    since: 2026-09-22
+    release: 2
+    mergedPR: 46
+    openPR: 146
+    closedIssue: 15
+    openIssue: 39
+    commit: 45
+  last180d:
+    since: 2026-06-24
+    release: 6
+    mergedPR: 99
+    openPR: 172
+    closedIssue: 29
+    openIssue: 48
+    commit: 105
+  last360d:
+    since: 2025-12-26
+    release: 13
+    mergedPR: 250
+    openPR: 188
+    closedIssue: 65
+    openIssue: 57
+    commit: 242
+  last720d:
+    since: 2024-12-31
+    release: 22
+    mergedPR: 467
+    openPR: 199
+    closedIssue: 365
+    openIssue: 117
+    commit: 509
+total:
+  release: 157
+  mergedPR: 2641
+  openPR: 207
+  closedIssue: 5912
+  openIssue: 507
+  commit: 3930
+---
+path: /home/runner/.x-repo/github.com/python-poetry/poetry
+collectedAt: 2026-12-21T05:29:46Z
+loc:
+  Python:
+    code: 65408
+    comments: 2068
+    blanks: 15286
+    files: 452
+  Json:
+    code: 9773
+    comments: 0
+    blanks: 0
+    files: 106
+  Html:
+    code: 4055
+    comments: 31
+    blanks: 2468
+    files: 26
+  Toml:
+    code: 1771
+    comments: 66
+    blanks: 375
+    files: 110
+  C:
+    code: 49
+    comments: 0
+    blanks: 9
+    files: 1
+  ReStructuredText:
+    code: 34
+    comments: 0
+    blanks: 0
+    files: 17
+  Sh:
+    code: 1
+    comments: 1
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 6597
+    blanks: 2956
+    files: 30
+  Text:
+    code: 0
+    comments: 16
+    blanks: 1
+    files: 9
+total:
+  code: 82249
+  comments: 8871
+  blanks: 21202
+  files: 752
+---
+
+---
