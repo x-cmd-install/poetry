@@ -24,16 +24,6 @@ x install poetry
 | Toml | 1,771 | 66 | 375 | 110 |
 | C | 49 | 0 | 9 | 1 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **3.1 / 10**
-
-评分最低的几项:
-
-- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/python-poetry/poetry>
@@ -48,22 +38,22 @@ x install poetry
 
 ## 流行度
 
-- **Star**: 34,310 · **Fork**: 2,791 · **开放 issue**: 6,418 · **贡献者**: 682
+- **Star**: 34,324 · **Fork**: 2,792 · **开放 issue**: 6,419 · **贡献者**: 682
 
 ## 累计统计
 
-- **发布数**: 157 · **已合并 PR**: 2641 · **开放 PR**: 205 · **已关闭 issue**: 5910 · **开放 issue**: 508 · **提交数**: 3930
+- **发布数**: 157 · **已合并 PR**: 2641 · **开放 PR**: 207 · **已关闭 issue**: 5912 · **开放 issue**: 507 · **提交数**: 3930
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 2 | 7 | 73 | 5 | 25 | 4 |
-| last60d | 2026-10-21 | 2 | 29 | 112 | 9 | 37 | 42 |
-| 90d | 2026-09-21 | 2 | 48 | 148 | 14 | 41 | 51 |
-| last180d | 2026-06-23 | 6 | 99 | 171 | 27 | 49 | 105 |
-| 360d | 2025-12-25 | 13 | 250 | 186 | 63 | 58 | 254 |
-| last720d | 2024-12-30 | 22 | 467 | 197 | 363 | 118 | 509 |
+| 30d | 2026-11-21 | 2 | 4 | 73 | 6 | 24 | 2 |
+| last60d | 2026-10-22 | 2 | 28 | 113 | 11 | 36 | 36 |
+| 90d | 2026-09-22 | 2 | 46 | 146 | 15 | 39 | 45 |
+| last180d | 2026-06-24 | 6 | 99 | 172 | 29 | 48 | 105 |
+| 360d | 2025-12-26 | 13 | 250 | 188 | 65 | 57 | 242 |
+| last720d | 2024-12-31 | 22 | 467 | 199 | 365 | 117 | 509 |
 
 ## Release 资产
 
@@ -81,4 +71,4 @@ poetry 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T04:54:26Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T05:30:09Z._

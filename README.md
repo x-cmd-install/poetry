@@ -24,16 +24,6 @@ Total: **81,091** lines of code across **695** files in the top 5 languages.
 | Toml | 1,771 | 66 | 375 | 110 |
 | C | 49 | 0 | 9 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **3.1 / 10**
-
-Lowest-scoring checks:
-
-- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/python-poetry/poetry>
@@ -48,22 +38,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,310 · **Forks**: 2,791 · **Open issues**: 6,418 · **Contributors**: 682
+- **Stars**: 34,324 · **Forks**: 2,792 · **Open issues**: 6,419 · **Contributors**: 682
 
 ## Totals (cumulative)
 
-- **Releases**: 157 · **Merged PRs**: 2641 · **Open PRs**: 205 · **Closed issues**: 5910 · **Open issues**: 508 · **Commits**: 3930
+- **Releases**: 157 · **Merged PRs**: 2641 · **Open PRs**: 207 · **Closed issues**: 5912 · **Open issues**: 507 · **Commits**: 3930
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 2 | 7 | 73 | 5 | 25 | 4 |
-| last60d | 2026-10-21 | 2 | 29 | 112 | 9 | 37 | 42 |
-| 90d | 2026-09-21 | 2 | 48 | 148 | 14 | 41 | 51 |
-| last180d | 2026-06-23 | 6 | 99 | 171 | 27 | 49 | 105 |
-| 360d | 2025-12-25 | 13 | 250 | 186 | 63 | 58 | 254 |
-| last720d | 2024-12-30 | 22 | 467 | 197 | 363 | 118 | 509 |
+| 30d | 2026-11-21 | 2 | 4 | 73 | 6 | 24 | 2 |
+| last60d | 2026-10-22 | 2 | 28 | 113 | 11 | 36 | 36 |
+| 90d | 2026-09-22 | 2 | 46 | 146 | 15 | 39 | 45 |
+| last180d | 2026-06-24 | 6 | 99 | 172 | 29 | 48 | 105 |
+| 360d | 2025-12-26 | 13 | 250 | 188 | 65 | 57 | 242 |
+| last720d | 2024-12-31 | 22 | 467 | 199 | 365 | 117 | 509 |
 
 ## Release assets
 
@@ -81,4 +71,4 @@ Install metadata for poetry lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:54:26Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:30:08Z._
