@@ -14,15 +14,25 @@ x install poetry
 
 ## Code insight
 
-Total: **81,091** lines of code across **695** files in the top 5 languages.
+Total: **81,192** lines of code across **695** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 65,408 | 2,068 | 15,286 | 452 |
+| Python | 65,509 | 2,068 | 15,294 | 452 |
 | Json | 9,773 | 0 | 0 | 106 |
 | Html | 4,055 | 31 | 2,468 | 26 |
 | Toml | 1,771 | 66 | 375 | 110 |
 | C | 49 | 0 | 9 | 1 |
+
+## OpenSSF Scorecard
+
+Overall score: **3.1 / 10**
+
+Lowest-scoring checks:
+
+- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -33,27 +43,27 @@ Total: **81,091** lines of code across **695** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.5.3` (2026-12-08)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-21
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 34,324 · **Forks**: 2,792 · **Open issues**: 6,419 · **Contributors**: 682
+- **Stars**: 34,345 · **Forks**: 2,733 · **Open issues**: 6,419 · **Contributors**: 682
 
 ## Totals (cumulative)
 
-- **Releases**: 157 · **Merged PRs**: 2641 · **Open PRs**: 207 · **Closed issues**: 5912 · **Open issues**: 507 · **Commits**: 3930
+- **Releases**: 157 · **Merged PRs**: 2642 · **Open PRs**: 210 · **Closed issues**: 5914 · **Open issues**: 505 · **Commits**: 3931
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 4 | 73 | 6 | 24 | 2 |
-| last60d | 2026-10-22 | 2 | 28 | 113 | 11 | 36 | 36 |
-| 90d | 2026-09-22 | 2 | 46 | 146 | 15 | 39 | 45 |
-| last180d | 2026-06-24 | 6 | 99 | 172 | 29 | 48 | 105 |
-| 360d | 2025-12-26 | 13 | 250 | 188 | 65 | 57 | 242 |
-| last720d | 2024-12-31 | 22 | 467 | 199 | 365 | 117 | 509 |
+| 30d | 2026-11-22 | 1 | 5 | 76 | 7 | 23 | 3 |
+| last60d | 2026-10-23 | 2 | 29 | 115 | 12 | 35 | 37 |
+| 90d | 2026-09-23 | 2 | 47 | 148 | 16 | 37 | 46 |
+| last180d | 2026-06-25 | 6 | 100 | 175 | 31 | 46 | 106 |
+| 360d | 2025-12-27 | 13 | 250 | 191 | 67 | 55 | 243 |
+| last720d | 2025-01-01 | 22 | 467 | 202 | 367 | 115 | 510 |
 
 ## Release assets
 
@@ -71,4 +81,4 @@ Install metadata for poetry lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:30:08Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:42:20Z._
