@@ -14,11 +14,11 @@ x install poetry
 
 ## Code insight
 
-Total: **81,192** lines of code across **695** files in the top 5 languages.
+Total: **81,235** lines of code across **695** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 65,509 | 2,068 | 15,294 | 452 |
+| Python | 65,552 | 2,072 | 15,300 | 452 |
 | Json | 9,773 | 0 | 0 | 106 |
 | Html | 4,055 | 31 | 2,468 | 26 |
 | Toml | 1,771 | 66 | 375 | 110 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.5.3` (2026-12-08)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-24
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 34,372 · **Forks**: 2,754 · **Open issues**: 6,423 · **Contributors**: 682
+- **Stars**: 34,375 · **Forks**: 2,759 · **Open issues**: 6,424 · **Contributors**: 683
 
 ## Totals (cumulative)
 
-- **Releases**: 157 · **Merged PRs**: 2642 · **Open PRs**: 219 · **Closed issues**: 5914 · **Open issues**: 509 · **Commits**: 3931
+- **Releases**: 157 · **Merged PRs**: 2644 · **Open PRs**: 224 · **Closed issues**: 5915 · **Open issues**: 509 · **Commits**: 3933
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 5 | 77 | 5 | 24 | 3 |
-| last60d | 2026-10-25 | 2 | 27 | 125 | 12 | 39 | 37 |
-| 90d | 2026-09-25 | 2 | 45 | 155 | 16 | 41 | 46 |
-| last180d | 2026-06-27 | 6 | 100 | 184 | 31 | 49 | 106 |
-| 360d | 2025-12-29 | 13 | 247 | 200 | 67 | 59 | 243 |
-| last720d | 2025-01-03 | 22 | 467 | 211 | 364 | 119 | 508 |
+| 30d | 2026-11-25 | 1 | 7 | 75 | 6 | 19 | 5 |
+| last60d | 2026-10-26 | 2 | 28 | 128 | 13 | 39 | 39 |
+| 90d | 2026-09-26 | 2 | 47 | 159 | 17 | 40 | 48 |
+| last180d | 2026-06-28 | 6 | 102 | 189 | 32 | 49 | 108 |
+| 360d | 2025-12-30 | 13 | 248 | 205 | 68 | 59 | 245 |
+| last720d | 2025-01-04 | 22 | 466 | 216 | 364 | 119 | 510 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for poetry lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:07:23Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:56:33Z._
