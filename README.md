@@ -14,11 +14,11 @@ x install poetry
 
 ## Code insight
 
-Total: **81,480** lines of code across **695** files in the top 5 languages.
+Total: **82,278** lines of code across **695** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 65,797 | 2,084 | 15,352 | 452 |
+| Python | 66,595 | 2,132 | 15,493 | 452 |
 | Json | 9,773 | 0 | 0 | 106 |
 | Html | 4,055 | 31 | 2,468 | 26 |
 | Toml | 1,771 | 66 | 375 | 110 |
@@ -42,35 +42,53 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `2.5.3` (2026-12-08)
-- **Last commit**: 2026-12-27
+- **Latest**: `2.5.4` (2026-12-28)
+- **Last commit**: 2026-12-28
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 34,415 · **Forks**: 2,782 · **Open issues**: 6,429 · **Contributors**: 684
+- **Stars**: 34,424 · **Forks**: 2,786 · **Open issues**: 6,430 · **Contributors**: 685
 
 ## Totals (cumulative)
 
-- **Releases**: 157 · **Merged PRs**: 2648 · **Open PRs**: 245 · **Closed issues**: 5917 · **Open issues**: 512 · **Commits**: 3937
+- **Releases**: 158 · **Merged PRs**: 2657 · **Open PRs**: 245 · **Closed issues**: 5917 · **Open issues**: 513 · **Commits**: 3944
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 10 | 90 | 6 | 23 | 9 |
-| last60d | 2026-10-29 | 2 | 29 | 148 | 13 | 42 | 37 |
-| 90d | 2026-09-29 | 2 | 48 | 174 | 18 | 44 | 51 |
-| last180d | 2026-07-01 | 6 | 106 | 209 | 32 | 51 | 112 |
-| 360d | 2026-01-02 | 13 | 247 | 227 | 69 | 63 | 247 |
-| last720d | 2025-01-07 | 21 | 450 | 238 | 338 | 120 | 497 |
+| 30d | 2026-11-29 | 2 | 19 | 87 | 5 | 23 | 16 |
+| last60d | 2026-10-30 | 3 | 38 | 148 | 13 | 43 | 44 |
+| 90d | 2026-09-30 | 3 | 57 | 172 | 18 | 45 | 58 |
+| last180d | 2026-07-02 | 7 | 115 | 209 | 32 | 52 | 119 |
+| 360d | 2026-01-03 | 14 | 256 | 227 | 69 | 64 | 254 |
+| last720d | 2025-01-08 | 22 | 454 | 238 | 333 | 121 | 500 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [poetry-2.5.3-py3-none-any.whl](https://github.com/python-poetry/poetry/releases/download/2.5.3/poetry-2.5.3-py3-none-any.whl) | 300.7 KiB | `other` |
-| [poetry-2.5.3.tar.gz](https://github.com/python-poetry/poetry/releases/download/2.5.3/poetry-2.5.3.tar.gz) | 3.2 MiB | `native/unknown` |
+| [poetry-2.5.4-py3-none-any.whl](https://github.com/python-poetry/poetry/releases/download/2.5.4/poetry-2.5.4-py3-none-any.whl) | 302.7 KiB | `other` |
+| [poetry-2.5.4.tar.gz](https://github.com/python-poetry/poetry/releases/download/2.5.4/poetry-2.5.4.tar.gz) | 3.2 MiB | `native/unknown` |
+
+## Distribution status
+
+Reported by **146** distros on [repology.org](https://repology.org/project/poetry). **7** are ✅ on the latest upstream release, **94** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.3.4` | ⚠️ outdated |
+| Debian 14 | `2.3.4` | ⚠️ outdated |
+| Debian 13 | `2.1.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.3.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.8.2` | ⚠️ outdated |
+| Arch | `2.5.1` | ⚠️ outdated |
+| Homebrew | `2.5.3` | ⚠️ outdated |
+| Fedora rawhide | `2.4.3` | ⚠️ outdated |
+| Nix unstable | `2.5.3` | ⚠️ outdated |
+| Alpine edge | `2.5.3` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.4.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -81,4 +99,4 @@ Install metadata for poetry lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:16:10Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:04:07Z._
