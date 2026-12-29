@@ -1,71 +1,3 @@
-- repo: alpine_3_18
-  subrepo: community
-  srcname: poetry
-  binname: poetry
-  visiblename: poetry
-  version: 1.4.2
-  origversion: 1.4.2-r1
-  status: outdated
-  summary: Python3 dependency management and packaging system
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: community
-  srcname: poetry
-  binname: poetry-pyc
-  visiblename: poetry-pyc
-  version: 1.4.2
-  origversion: 1.4.2-r1
-  status: outdated
-  summary: Precompiled Python bytecode for poetry
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: wakemeops
-  subrepo: dev
-  binname: poetry
-  visiblename: poetry
-  version: 1.8.5
-  origversion: 1.8.5-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: dev
-  binname: poetry
-  visiblename: poetry
-  version: 1.8.4
-  origversion: 1.8.4-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: dev
-  binname: poetry
-  visiblename: poetry
-  version: 1.8.3
-  origversion: 1.8.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: dev
-  binname: poetry
-  visiblename: poetry
-  version: 1.8.2
-  origversion: 1.8.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
 - repo: wakemeops
   subrepo: dev
   binname: poetry
@@ -93,6 +25,67 @@
   status: legacy
   maintainers:
     - ops2deb@upciti.com
+- repo: kali_rolling
+  subrepo: main
+  srcname: poetry
+  binnames:
+    - python3-poetry
+  visiblename: poetry
+  version: 2.3.4
+  origversion: 2.3.4-5
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - eamanu@debian.org
+  categories:
+    - misc
+- repo: mx_21_testing
+  srcname: poetry
+  binnames:
+    - python3-poetry
+  visiblename: poetry
+  version: 1.1.12
+  origversion: 1.1.12+dfsg-1~mx21+1
+  status: outdated
+  maintainers:
+    - stevep@mxlinux.org
+    - eamanu@yaerobi.com
+  categories:
+    - python
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: poetry
+  binnames:
+    - python3-poetry
+  visiblename: poetry
+  version: 2.3.4
+  origversion: 2.3.4-5
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - eamanu@debian.org
+  categories:
+    - misc
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: python-poetry
+  binname: python-poetry
+  visiblename: python-poetry
+  version: 2.5.1
+  origversion: 2.5.1-2
+  status: outdated
+  summary: Python dependency management and packaging made easy
+  licenses:
+    - MIT
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 2.5.3
+  origversion: 2.5.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: alpine_3_24
   subrepo: community
   srcname: poetry
@@ -119,14 +112,52 @@
     - michal@polanski.me
   licenses:
     - MIT
-- repo: alpine_edge
+- repo: aur
+  srcname: python-poetry-git
+  binname: python-poetry-git
+  visiblename: python-poetry-git
+  version: 2.0.0.r116.g3986d76f
+  origversion: 2.0.0.r116.g3986d76f-1
+  status: rolling
+  summary: Python dependency management and packaging made easy
+  maintainers:
+    - carlosal1015@aur
+  licenses:
+    - MIT
+- repo: alpine_3_25
   subrepo: community
   srcname: poetry
   binname: poetry
   visiblename: poetry
   version: 2.5.2
   origversion: 2.5.2-r0
-  status: newest
+  status: outdated
+  summary: Python3 dependency management and packaging system
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: poetry
+  binname: poetry-pyc
+  visiblename: poetry-pyc
+  version: 2.5.2
+  origversion: 2.5.2-r0
+  status: outdated
+  summary: Precompiled Python bytecode for poetry
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: poetry
+  binname: poetry
+  visiblename: poetry
+  version: 2.5.3
+  origversion: 2.5.3-r0
+  status: outdated
   summary: Python3 dependency management and packaging system
   maintainers:
     - michal@polanski.me
@@ -137,9 +168,9 @@
   srcname: poetry
   binname: poetry-pyc
   visiblename: poetry-pyc
-  version: 2.5.2
-  origversion: 2.5.2-r0
-  status: newest
+  version: 2.5.3
+  origversion: 2.5.3-r0
+  status: outdated
   summary: Precompiled Python bytecode for poetry
   maintainers:
     - michal@polanski.me
@@ -150,9 +181,9 @@
   binnames:
     - python3-module-poetry
   visiblename: python3-module-poetry
-  version: 2.5.2
-  origversion: 2.5.2-alt1
-  status: newest
+  version: 2.5.3
+  origversion: 2.5.3-alt1
+  status: outdated
   summary: Poetry -- Python build system
   maintainers:
     - aris@altlinux.org
@@ -196,6 +227,18 @@
   maintainers:
     - team+python@tracker.debian.org
     - eamanu@yaerobi.com
+- repo: apertis_v2025
+  subrepo: v2025-security/development
+  srcname: poetry
+  binnames:
+    - python3-poetry
+  visiblename: poetry
+  version: 1.3.2
+  origversion: 1.3.2+dfsg-3+deb12u2+apertis0
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - eamanu@yaerobi.com
 - repo: arch
   subrepo: extra
   srcname: python-poetry
@@ -205,18 +248,6 @@
   origversion: 2.5.1-2
   status: outdated
   summary: Python dependency management and packaging made easy
-  licenses:
-    - MIT
-- repo: aur
-  srcname: python-poetry-git
-  binname: python-poetry-git
-  visiblename: python-poetry-git
-  version: 2.0.0.r116.g3986d76f
-  origversion: 2.0.0.r116.g3986d76f-1
-  status: rolling
-  summary: Python dependency management and packaging made easy
-  maintainers:
-    - carlosal1015@aur
   licenses:
     - MIT
 - repo: artix
@@ -234,7 +265,7 @@
   subrepo: contrib
   srcname: python3-poetry
   visiblename: python3-poetry
-  version: 2.5.2
+  version: 2.5.4
   origversion: null
   status: newest
   summary: python3 packaging and dependency management made easy
@@ -275,7 +306,7 @@
     - python3-poetry
   visiblename: poetry
   version: 2.3.4
-  origversion: 2.3.4-4
+  origversion: 2.3.4-5
   status: outdated
   maintainers:
     - team+python@tracker.debian.org
@@ -289,21 +320,7 @@
     - python3-poetry
   visiblename: poetry
   version: 2.3.4
-  origversion: 2.3.4-4
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - eamanu@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: poetry
-  binnames:
-    - python3-poetry
-  visiblename: poetry
-  version: 2.3.4
-  origversion: 2.3.4-4
+  origversion: 2.3.4-5
   status: outdated
   maintainers:
     - team+python@tracker.debian.org
@@ -344,9 +361,9 @@
   srcname: devel/py-poetry
   binname: py312-poetry
   visiblename: devel/py-poetry
-  version: 2.5.2
+  version: 2.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Python dependency management and packaging made easy
   maintainers:
     - sunpoet@freebsd.org
@@ -356,6 +373,20 @@
   srcname: dev-python/poetry
   visiblename: dev-python/poetry
   version: 2.5.2
+  origversion: null
+  status: legacy
+  summary: A frontend for poetry - a python dependency management and packaging tool
+  maintainers:
+    - python@gentoo.org
+    - martin-kokos@protonmail.com
+  licenses:
+    - MIT
+  categories:
+    - dev-python
+- repo: gentoo
+  srcname: dev-python/poetry
+  visiblename: dev-python/poetry
+  version: 2.5.4
   origversion: null
   status: newest
   summary: A frontend for poetry - a python dependency management and packaging tool
@@ -369,7 +400,7 @@
 - repo: gentoo
   srcname: dev-python/poetry
   visiblename: dev-python/poetry
-  version: 2.5.1
+  version: 2.5.3
   origversion: null
   status: legacy
   summary: A frontend for poetry - a python dependency management and packaging tool
@@ -391,9 +422,9 @@
 - repo: homebrew
   srcname: poetry
   visiblename: poetry
-  version: 2.5.2
+  version: 2.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Python package management tool
 - repo: homebrew
   srcname: poetry
@@ -402,38 +433,10 @@
   origversion: null
   status: rolling
   summary: Python package management tool
-- repo: kali_rolling
-  subrepo: main
-  srcname: poetry
-  binnames:
-    - python3-poetry
-  visiblename: poetry
-  version: 2.3.4
-  origversion: 2.3.4-4
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - eamanu@debian.org
-  categories:
-    - misc
 - repo: liguros_develop
   srcname: dev-python/poetry
   visiblename: dev-python/poetry
   version: 2.5.2
-  origversion: null
-  status: newest
-  summary: A frontend for poetry - a python dependency management and packaging tool
-  maintainers:
-    - python@gentoo.org
-    - martin-kokos@protonmail.com
-  licenses:
-    - MIT
-  categories:
-    - dev-python
-- repo: liguros_develop
-  srcname: dev-python/poetry
-  visiblename: dev-python/poetry
-  version: 2.5.1
   origversion: null
   status: legacy
   summary: A frontend for poetry - a python dependency management and packaging tool
@@ -444,17 +447,48 @@
     - MIT
   categories:
     - dev-python
-- repo: manjaro_stable
-  subrepo: extra
+- repo: liguros_develop
+  srcname: dev-python/poetry
+  visiblename: dev-python/poetry
+  version: 2.5.3
+  origversion: null
+  status: outdated
+  summary: A frontend for poetry - a python dependency management and packaging tool
+  maintainers:
+    - python@gentoo.org
+    - martin-kokos@protonmail.com
+  licenses:
+    - MIT
+  categories:
+    - dev-python
+- repo: macports
+  srcname: python/poetry
+  binname: poetry
+  visiblename: poetry
+  version: 2.5.2
+  origversion: null
+  status: outdated
+  summary: Python dependency management and packaging made easy.
+  maintainers:
+    - dgilman@github
+  licenses:
+    - MIT
+  categories:
+    - python
+- repo: mageia_cauldron
+  subrepo: core/release
   srcname: python-poetry
-  binname: python-poetry
+  binnames:
+    - python3-poetry
   visiblename: python-poetry
-  version: 2.5.1
-  origversion: 2.5.1-1
+  version: 2.5.3
+  origversion: 2.5.3-1.mga11
   status: outdated
   summary: Python dependency management and packaging made easy
   licenses:
-    - MIT
+    - GPLv2+
+  categories:
+    - Development/Python
 - repo: manjaro_testing
   subrepo: extra
   srcname: python-poetry
@@ -481,9 +515,9 @@
   srcname: mingw-w64-python-poetry
   binname: mingw-w64-clang-x86_64-python-poetry
   visiblename: mingw-w64-clang-x86_64-python-poetry
-  version: 2.5.2
-  origversion: 2.5.2-1
-  status: newest
+  version: 2.5.3
+  origversion: 2.5.3-1
+  status: outdated
   summary: Python dependency management and packaging made easy (mingw-w64)
   licenses:
     - spdx:MIT
@@ -491,20 +525,9 @@
   srcname: mingw-w64-python-poetry
   binname: mingw-w64-clang-aarch64-python-poetry
   visiblename: mingw-w64-clang-aarch64-python-poetry
-  version: 2.5.2
-  origversion: 2.5.2-1
-  status: newest
-  summary: Python dependency management and packaging made easy (mingw-w64)
-  licenses:
-    - spdx:MIT
-- repo: msys2_mingw
-  subrepo: x86_64
-  srcname: mingw-w64-python-poetry
-  binname: mingw-w64-x86_64-python-poetry
-  visiblename: mingw-w64-x86_64-python-poetry
-  version: 2.5.2
-  origversion: 2.5.2-1
-  status: newest
+  version: 2.5.3
+  origversion: 2.5.3-1
+  status: outdated
   summary: Python dependency management and packaging made easy (mingw-w64)
   licenses:
     - spdx:MIT
@@ -512,25 +535,12 @@
   srcname: mingw-w64-python-poetry
   binname: mingw-w64-ucrt-x86_64-python-poetry
   visiblename: mingw-w64-ucrt-x86_64-python-poetry
-  version: 2.5.2
-  origversion: 2.5.2-1
-  status: newest
+  version: 2.5.3
+  origversion: 2.5.3-1
+  status: outdated
   summary: Python dependency management and packaging made easy (mingw-w64)
   licenses:
     - spdx:MIT
-- repo: mx_21_testing
-  srcname: poetry
-  binnames:
-    - python3-poetry
-  visiblename: poetry
-  version: 1.1.12
-  origversion: 1.1.12+dfsg-1~mx21+1
-  status: outdated
-  maintainers:
-    - stevep@mxlinux.org
-    - eamanu@yaerobi.com
-  categories:
-    - python
 - repo: nix_stable_26_05
   srcname: poetry
   visiblename: poetry
@@ -548,7 +558,7 @@
   visiblename: poetry
   version: 2.5.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Python dependency management and packaging made easy
   maintainers:
     - jake.waksbaum@gmail.com
@@ -558,29 +568,15 @@
 - repo: nix_unstable
   srcname: poetry
   visiblename: poetry
-  version: 2.5.2
+  version: 2.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Python dependency management and packaging made easy
   maintainers:
     - jake.waksbaum@gmail.com
     - nix@dotlambda.de
   licenses:
     - MIT
-- repo: ubuntu_22_04
-  subrepo: jammy/universe
-  srcname: poetry
-  binnames:
-    - python3-poetry
-  visiblename: poetry
-  version: 1.1.12
-  origversion: 1.1.12+dfsg-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - eamanu@yaerobi.com
-  categories:
-    - universe/misc
 - repo: openmamba
   subrepo: base
   srcname: python-poetry
@@ -589,6 +585,22 @@
   visiblename: python-poetry
   version: 2.5.2
   origversion: 2.5.2-1mamba
+  status: legacy
+  summary: Python dependency management and packaging made easy
+  maintainers:
+    - silvan@openmamba.org
+  licenses:
+    - MIT
+  categories:
+    - System/Libraries
+- repo: openmamba
+  subrepo: devel-autodist
+  srcname: python-poetry
+  binnames:
+    - python-poetry
+  visiblename: python-poetry
+  version: 2.5.4
+  origversion: 2.5.4-1mamba
   status: newest
   summary: Python dependency management and packaging made easy
   maintainers:
@@ -619,8 +631,8 @@
   binnames:
     - python-poetry
   visiblename: python-poetry
-  version: 2.5.2
-  origversion: 2.5.2-1
+  version: 2.5.4
+  origversion: 2.5.4-1
   status: newest
   summary: Python dependency management and packaging made easy
   maintainers:
@@ -637,7 +649,7 @@
     - python313-poetry
   visiblename: python-poetry
   version: 2.4.1
-  origversion: 2.4.1-1.2
+  origversion: 2.4.1-1.3
   status: outdated
   summary: Python dependency management and packaging
   licenses:
@@ -672,9 +684,9 @@
   srcname: devel/py-poetry
   binname: py314-poetry
   visiblename: devel/py-poetry
-  version: 2.5.2
+  version: 2.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Python dependency management and packaging made easy
   maintainers:
     - pkgsrc-users@netbsd.org
@@ -684,7 +696,7 @@
   srcname: poetry
   binname: poetry
   visiblename: poetry
-  version: 2.5.2
+  version: 2.5.4
   origversion: null
   status: newest
   summary: Python dependency management and packaging made easy.
@@ -738,7 +750,7 @@
   subrepo: main
   binname: poetry
   visiblename: poetry
-  version: 2.5.2
+  version: 2.5.4
   origversion: null
   status: newest
   licenses:
@@ -760,9 +772,9 @@
 - repo: t2
   srcname: poetry
   visiblename: poetry
-  version: 2.5.2
+  version: 2.5.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Python packaging and dependency management made easy
   maintainers:
     - rene@exactco.de
@@ -781,6 +793,20 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - eamanu@yaerobi.com
+  categories:
+    - universe/misc
+- repo: ubuntu_22_04
+  subrepo: jammy/universe
+  srcname: poetry
+  binnames:
+    - python3-poetry
+  visiblename: poetry
+  version: 1.1.12
+  origversion: 1.1.12+dfsg-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
     - eamanu@yaerobi.com
   categories:
     - universe/misc
@@ -805,20 +831,50 @@
     - python3-poetry
   visiblename: poetry
   version: 2.3.4
-  origversion: 2.3.4-4
+  origversion: 2.3.4-5
   status: outdated
   maintainers:
     - team+python@tracker.debian.org
     - eamanu@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: python-poetry-git
+  binname: python-poetry-git
+  visiblename: python-poetry-git
+  version: 2.0.0.r116.g3986d76f
+  origversion: 2.0.0.r116.g3986d76f-1
+  status: rolling
+  summary: Python dependency management and packaging made easy
+  maintainers:
+    - carlosal1015@aur
+  licenses:
+    - MIT
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 2.5.4
+  origversion: 2.5.4-1~ops2deb
+  status: newest
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 2.5.2
+  origversion: 2.5.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: wakemeops
   subrepo: dev
   binname: poetry
   visiblename: poetry
   version: 2.5.1
   origversion: 2.5.1-1~ops2deb
-  status: outdated
+  status: legacy
   maintainers:
     - ops2deb@upciti.com
 - repo: wakemeops
@@ -879,46 +935,6 @@
   subrepo: dev
   binname: poetry
   visiblename: poetry
-  version: 1.8.1
-  origversion: 1.8.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: dev
-  binname: poetry
-  visiblename: poetry
-  version: 1.8.0
-  origversion: 1.8.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: dev
-  binname: poetry
-  visiblename: poetry
-  version: 1.7.0
-  origversion: 1.7.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: dev
-  binname: poetry
-  visiblename: poetry
-  version: 1.7.1
-  origversion: 1.7.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: dev
-  binname: poetry
-  visiblename: poetry
   version: 1.6.1
   origversion: 1.6.1-1~ops2deb
   status: legacy
@@ -941,16 +957,6 @@
   visiblename: poetry
   version: 1.5.1
   origversion: 1.5.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: dev
-  binname: poetry
-  visiblename: poetry
-  version: 1.5.0
-  origversion: 1.5.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -985,142 +991,6 @@
   maintainers:
     - ops2deb@upciti.com
   vulnerable: true
-- repo: wakemeops
-  subrepo: dev
-  binname: poetry
-  visiblename: poetry
-  version: 2.3.2
-  origversion: 2.3.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: dev
-  binname: poetry
-  visiblename: poetry
-  version: 2.1.1
-  origversion: 2.1.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: dev
-  binname: poetry
-  visiblename: poetry
-  version: 2.3.1
-  origversion: 2.3.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: dev
-  binname: poetry
-  visiblename: poetry
-  version: 2.0.1
-  origversion: 2.0.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: dev
-  binname: poetry
-  visiblename: poetry
-  version: 2.0.0
-  origversion: 2.0.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: dev
-  binname: poetry
-  visiblename: poetry
-  version: 2.3.0
-  origversion: 2.3.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: dev
-  binname: poetry
-  visiblename: poetry
-  version: 2.2.1
-  origversion: 2.2.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: wakemeops
-  subrepo: dev
-  binname: poetry
-  visiblename: poetry
-  version: 2.2.0
-  origversion: 2.2.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: community
-  srcname: poetry
-  binname: poetry
-  visiblename: poetry
-  version: 1.7.1
-  origversion: 1.7.1-r0
-  status: outdated
-  summary: Python3 dependency management and packaging system
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: community
-  srcname: poetry
-  binname: poetry-pyc
-  visiblename: poetry-pyc
-  version: 1.7.1
-  origversion: 1.7.1-r0
-  status: outdated
-  summary: Precompiled Python bytecode for poetry
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: community
-  srcname: poetry
-  binname: poetry
-  visiblename: poetry
-  version: 1.8.3
-  origversion: 1.8.3-r0
-  status: outdated
-  summary: Python3 dependency management and packaging system
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: community
-  srcname: poetry
-  binname: poetry-pyc
-  visiblename: poetry-pyc
-  version: 1.8.3
-  origversion: 1.8.3-r0
-  status: outdated
-  summary: Precompiled Python bytecode for poetry
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - MIT
-  vulnerable: true
 - repo: alpine_3_21
   subrepo: community
   srcname: poetry
@@ -1134,6 +1004,160 @@
     - michal@polanski.me
   licenses:
     - MIT
+  vulnerable: true
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 1.8.0
+  origversion: 1.8.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 1.7.1
+  origversion: 1.7.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: deepin_23
+  subrepo: main
+  srcname: poetry
+  binnames:
+    - python3-poetry
+  visiblename: poetry
+  version: 1.6.1
+  origversion: 1.6.1+dfsg-2deepin2
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - eamanu@debian.org
+  categories:
+    - python
+  vulnerable: true
+- repo: deepin_25
+  subrepo: main
+  srcname: poetry
+  binnames:
+    - python3-poetry
+  visiblename: poetry
+  version: 2.1.1
+  origversion: 2.1.1+dfsg-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - eamanu@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 1.5.0
+  origversion: 1.5.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: community
+  srcname: poetry
+  binname: poetry
+  visiblename: poetry
+  version: 1.4.2
+  origversion: 1.4.2-r1
+  status: outdated
+  summary: Python3 dependency management and packaging system
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: community
+  srcname: poetry
+  binname: poetry-pyc
+  visiblename: poetry-pyc
+  version: 1.4.2
+  origversion: 1.4.2-r1
+  status: outdated
+  summary: Precompiled Python bytecode for poetry
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: community
+  srcname: poetry
+  binname: poetry
+  visiblename: poetry
+  version: 1.7.1
+  origversion: 1.7.1-r0
+  status: outdated
+  summary: Python3 dependency management and packaging system
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: community
+  srcname: poetry
+  binname: poetry-pyc
+  visiblename: poetry-pyc
+  version: 1.7.1
+  origversion: 1.7.1-r0
+  status: outdated
+  summary: Precompiled Python bytecode for poetry
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: community
+  srcname: poetry
+  binname: poetry
+  visiblename: poetry
+  version: 1.8.3
+  origversion: 1.8.3-r0
+  status: outdated
+  summary: Python3 dependency management and packaging system
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: community
+  srcname: poetry
+  binname: poetry-pyc
+  visiblename: poetry-pyc
+  version: 1.8.3
+  origversion: 1.8.3-r0
+  status: outdated
+  summary: Precompiled Python bytecode for poetry
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 1.7.0
+  origversion: 1.7.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
   vulnerable: true
 - repo: alpine_3_21
   subrepo: community
@@ -1273,36 +1297,6 @@
   categories:
     - misc
   vulnerable: true
-- repo: deepin_23
-  subrepo: main
-  srcname: poetry
-  binnames:
-    - python3-poetry
-  visiblename: poetry
-  version: 1.6.1
-  origversion: 1.6.1+dfsg-2deepin2
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - eamanu@debian.org
-  categories:
-    - python
-  vulnerable: true
-- repo: deepin_25
-  subrepo: main
-  srcname: poetry
-  binnames:
-    - python3-poetry
-  visiblename: poetry
-  version: 2.1.1
-  origversion: 2.1.1+dfsg-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - eamanu@debian.org
-  categories:
-    - misc
-  vulnerable: true
 - repo: fedora_40
   subrepo: release
   srcname: poetry
@@ -1383,16 +1377,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: wakemeops
-  subrepo: dev
-  binname: poetry
-  visiblename: poetry
-  version: 2.1.3
-  origversion: 2.1.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
 - repo: fedora_44
   subrepo: release
   srcname: poetry
@@ -1424,37 +1408,7 @@
   categories:
     - dev-python
   vulnerable: true
-- repo: macports
-  srcname: python/poetry
-  binname: poetry
-  visiblename: poetry
-  version: 2.2.1
-  origversion: null
-  status: outdated
-  summary: Python dependency management and packaging made easy.
-  maintainers:
-    - dgilman@github
-  licenses:
-    - MIT
-  categories:
-    - python
-  vulnerable: true
 - repo: mageia_10
-  subrepo: core/release
-  srcname: python-poetry
-  binnames:
-    - python3-poetry
-  visiblename: python-poetry
-  version: 2.1.3
-  origversion: 2.1.3-1.mga10
-  status: outdated
-  summary: Python dependency management and packaging made easy
-  licenses:
-    - GPLv2+
-  categories:
-    - Development/Python
-  vulnerable: true
-- repo: mageia_cauldron
   subrepo: core/release
   srcname: python-poetry
   binnames:
@@ -1521,16 +1475,6 @@
   licenses:
     - MIT
   vulnerable: true
-- repo: wakemeops
-  subrepo: dev
-  binname: poetry
-  visiblename: poetry
-  version: 2.1.2
-  origversion: 2.1.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-  vulnerable: true
 - repo: openmandriva_6_0
   subrepo: main/release
   srcname: python-poetry
@@ -1562,7 +1506,7 @@
     - Development/Languages/Python
   vulnerable: true
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: poetry
   binnames:
     - python3-poetry
@@ -1577,7 +1521,7 @@
     - misc
   vulnerable: true
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: poetry
   binnames:
     - python3-poetry
@@ -1713,8 +1657,158 @@
   subrepo: dev
   binname: poetry
   visiblename: poetry
+  version: 2.3.2
+  origversion: 2.3.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 2.3.1
+  origversion: 2.3.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 2.3.0
+  origversion: 2.3.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 2.2.1
+  origversion: 2.2.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 2.2.0
+  origversion: 2.2.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
   version: 2.1.4
   origversion: 2.1.4-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 2.1.3
+  origversion: 2.1.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 2.1.2
+  origversion: 2.1.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 2.1.1
+  origversion: 2.1.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 2.0.1
+  origversion: 2.0.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 2.0.0
+  origversion: 2.0.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 1.8.5
+  origversion: 1.8.5-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 1.8.4
+  origversion: 1.8.4-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 1.8.3
+  origversion: 1.8.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 1.8.2
+  origversion: 1.8.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+  vulnerable: true
+- repo: wakemeops
+  subrepo: dev
+  binname: poetry
+  visiblename: poetry
+  version: 1.8.1
+  origversion: 1.8.1-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
