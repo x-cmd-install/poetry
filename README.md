@@ -14,11 +14,11 @@ x install poetry
 
 ## Code insight
 
-Total: **82,696** lines of code across **695** files in the top 5 languages.
+Total: **83,100** lines of code across **695** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 67,013 | 2,139 | 15,552 | 452 |
+| Python | 67,417 | 2,160 | 15,611 | 452 |
 | Json | 9,773 | 0 | 0 | 106 |
 | Html | 4,055 | 31 | 2,468 | 26 |
 | Toml | 1,771 | 66 | 375 | 110 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,467 · **Forks**: 2,803 · **Open issues**: 6,437 · **Contributors**: 686
+- **Stars**: 34,477 · **Forks**: 2,810 · **Open issues**: 6,438 · **Contributors**: 688
 
 ## Totals (cumulative)
 
-- **Releases**: 158 · **Merged PRs**: 2664 · **Open PRs**: 258 · **Closed issues**: 5921 · **Open issues**: 516 · **Commits**: 3951
+- **Releases**: 158 · **Merged PRs**: 2668 · **Open PRs**: 262 · **Closed issues**: 5925 · **Open issues**: 513 · **Commits**: 3955
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 2 | 25 | 100 | 4 | 27 | 23 |
-| last60d | 2026-11-02 | 3 | 44 | 154 | 13 | 45 | 51 |
-| 90d | 2026-10-03 | 3 | 63 | 180 | 18 | 49 | 65 |
-| last180d | 2026-07-05 | 7 | 122 | 222 | 31 | 56 | 126 |
-| 360d | 2026-01-06 | 14 | 263 | 240 | 69 | 68 | 261 |
-| last720d | 2025-01-11 | 22 | 455 | 251 | 324 | 125 | 497 |
+| 30d | 2026-12-03 | 2 | 28 | 102 | 4 | 28 | 27 |
+| last60d | 2026-11-03 | 3 | 47 | 155 | 13 | 45 | 55 |
+| 90d | 2026-10-04 | 3 | 66 | 185 | 18 | 50 | 69 |
+| last180d | 2026-07-06 | 7 | 126 | 226 | 31 | 57 | 130 |
+| 360d | 2026-01-07 | 14 | 267 | 244 | 69 | 69 | 265 |
+| last720d | 2025-01-12 | 22 | 459 | 255 | 321 | 126 | 496 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for poetry lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:45:40Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:02:01Z._
